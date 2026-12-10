@@ -22,8 +22,9 @@ npm run dev
 | 変数 | 説明 |
 |------|------|
 | `NEXT_PUBLIC_SITE_URL` | 公開URL（OGP用） |
-| `NEXT_PUBLIC_GA_MEASUREMENT_ID` | GA4 測定ID（`G-XXXXXXXXXX`） |
 | `NEXT_PUBLIC_X_URL` | X プロフィールURL |
+
+GA4 測定IDは `src/lib/analytics.ts` にハードコードしています。
 
 ## ビルド
 
@@ -60,7 +61,6 @@ npm run deploy
 | `CLOUDFLARE_API_TOKEN` | Workers デプロイ権限付き API トークン |
 | `CLOUDFLARE_ACCOUNT_ID` | Cloudflare アカウント ID |
 | `NEXT_PUBLIC_SITE_URL` | `https://sakatwun.com` |
-| `NEXT_PUBLIC_GA_MEASUREMENT_ID` | GA4 測定ID |
 | `NEXT_PUBLIC_X_URL` | `https://x.com/sakatwun` |
 
 ### API トークンの作成
