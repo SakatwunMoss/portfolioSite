@@ -20,8 +20,8 @@ export const works: Work[] = [
     title: "イヤホン比較サイト",
     description:
       "イヤホン・ヘッドホンのスペック比較サイト。フィルタリングと一覧表示を中心に、使いやすいUIを意識して開発しました。",
-    url: "https://earphone-comp.vercel.app/",
-    imageUrl: "https://earphone-comp.vercel.app/images/og-image.jpg",
+    url: "https://earphone-compare.com/",
+    imageUrl: "https://earphone-compare.com/images/og-image.jpg",
     tags: ["Next.js", "Vercel", "Supabase"],
   },
   {
