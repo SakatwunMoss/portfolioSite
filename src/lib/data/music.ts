@@ -23,6 +23,17 @@ export const tracks: Track[] = [
     platform: "linkcore",
   },
   {
+    id: "YPhbxrC3",
+    titleJa: "SAKATWUN DA 2",
+    titleEn: "SAKATWUN DA 2",
+    description:
+      "「SAKATWUN DA」に続くシリーズ第2弾。SAKATWUN DA GARAGE 名義で、Sakatwun Da M.I.C. の世界観をガラージで再構築したトラックです。各種ストリーミングで配信中。",
+    embedUrl: "https://linkco.re/embed/YPhbxrC3",
+    shareUrl: "https://linkco.re/YPhbxrC3",
+    artworkUrl: "/images/music/sakatwun-da-2.png",
+    platform: "linkcore",
+  },
+  {
     id: "vn3q5rkvc15i",
     titleJa: "CAMP IN CEBU",
     titleEn: "CAMP IN CEBU",
