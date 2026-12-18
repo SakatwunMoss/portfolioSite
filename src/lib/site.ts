@@ -28,7 +28,7 @@ export const siteConfig = {
     "Next.js / React / TypeScript",
     "Tailwind CSS",
     "Supabase",
-    "Cloudflare Workers / D1",
+    "Cloudflare Workers / R2",
     "Vercel / Cloudflare Workers",
     "Music Production",
   ],

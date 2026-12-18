@@ -8,12 +8,11 @@ export type Work = {
 
 export const works: Work[] = [
   {
-    title: "スマホケース比較サイト",
+    title: "交換部品ドットコム",
     description:
-      "スマートフォンケースを条件で絞り込み、比較できるWebアプリ。商品データの管理と検索UIをNext.jsで構築しました。",
-    url: "https://smartphone-case-comp-site.vercel.app/",
-    imageUrl:
-      "https://smartphone-case-comp-site.vercel.app/images/og-image.png",
+      "シェーバーの替刃や電動歯ブラシの替えブラシを、本体の型番から逆引きできるサイト。メーカー公式資料から適合データを整備し、ショップ別の価格比較もできるようにしました。",
+    url: "https://koukan-buhin.com/",
+    imageUrl: "https://koukan-buhin.com/images/og-image.jpg",
     tags: ["Next.js", "Vercel", "Supabase"],
   },
   {
@@ -27,9 +26,14 @@ export const works: Work[] = [
   {
     title: "ラーメン店比較サイト",
     description:
-      "ラーメン店の情報を比較・検索できるサイト。Cloudflare Workers（OpenNext）とD1を使ったエッジ構成で運用しています。",
+      "全国のラーメン店を比較・検索できるサイト。Cloudflare Workers（OpenNext）で動かし、店舗データは週次バッチで生成したJSONをR2から配信する構成で運用しています。",
     url: "https://ramen-compare.com/",
     imageUrl: "https://ramen-compare.com/opengraph-image.png",
-    tags: ["Next.js", "Cloudflare Workers (OpenNext)", "D1"],
+    tags: [
+      "Next.js",
+      "Cloudflare Workers (OpenNext)",
+      "R2",
+      "GitHub Actions",
+    ],
   },
 ];

@@ -8,7 +8,7 @@ import { createPageMetadata, creativeWorksJsonLd } from "@/lib/seo";
 export const metadata: Metadata = createPageMetadata({
   title: "Works",
   description:
-    "Sakatwun Da M.I.C. のWeb制作実績一覧。Next.js・TypeScript・Supabase・Cloudflare Workersを活用した比較・検索サイトの開発事例を紹介。スマホケース・イヤホン・ラーメン店の比較サイトなどを掲載しています。",
+    "Sakatwun Da M.I.C. のWeb制作実績一覧。Next.js・TypeScript・Supabase・Cloudflare Workersを活用した比較・検索サイトの開発事例を紹介。交換部品ドットコム・イヤホン・ラーメン店の比較サイトなどを掲載しています。",
   path: "/works/",
 });
 
